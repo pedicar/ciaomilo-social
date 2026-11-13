@@ -1,0 +1,12 @@
+{
+  "name": "risponde-2026-11-22",
+  "mittente": "Domanda frequente",
+  "domanda": "Due banche mi hanno detto no per il conto. Come faccio?",
+  "passi": [
+    ["1. La lettera di rifiuto", "Se la banca dice no, deve darti una lettera con il motivo.", "Se non risponde entro 15 giorni, vale come un no."],
+    ["2. La Banque de France", "Chiedi il «droit au compte»: online, allo sportello o per posta.", "Tra i documenti: identità, prova di domicilio, lettera di rifiuto."],
+    ["3. La banca designata", "Entro 1 giorno lavorativo ti indica una banca che deve aprirti il conto.", "I servizi di base sono gratuiti: carta, bonifici, prelievi."]
+  ],
+  "consiglio": ["Il consiglio di Milo", "Vale se vivi in Francia e non hai già un conto qui.", "Fonte: service-public.fr · Le guide su ciaomilo.it"],
+  "chiusura": "Quante banche hai girato per aprire il conto?"
+}
