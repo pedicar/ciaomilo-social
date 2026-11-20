@@ -1,0 +1,12 @@
+{
+  "name": "risponde-2026-11-29",
+  "mittente": "Domanda frequente",
+  "domanda": "Sono appena arrivato in Francia: come faccio ad avere la carte Vitale?",
+  "passi": [
+    ["1. Il numero", "Prima ti serve il numero di sicurezza sociale definitivo.", "Senza quello la carte Vitale non si può chiedere."],
+    ["2. La richiesta", "Poi la ordini dal tuo account ameli, oppure per posta col modulo.", "Online arriva in circa 2 settimane, per posta in circa 3."],
+    ["3. Nel frattempo", "Scarica dall'account ameli l'attestation de droits.", "Dimostra i tuoi diritti finché la carta non arriva."]
+  ],
+  "consiglio": ["Il consiglio di Milo", "Poi dichiara subito il médecin traitant: rimborsi al 70%.", "Fonti: service-public.fr, ameli.fr · Guide su ciaomilo.it"],
+  "chiusura": "Quanto ci hai messo ad avere la carte Vitale?"
+}
