@@ -39,6 +39,14 @@ EP={
    ('Justificatif','iu-sti-fi-ca-tìf','SCIUSTIFICATÌF','Te lo chiederanno ogni settimana.'),
    ('Sécurité sociale','sècurite sociàle','SECURITÈ SOSIÀL','Quella della Carte Vitale.')],
    'Qual è la parola della burocrazia che ti fa più paura?'),
+ 'fonetico-natale': (5,'Natale','#b3261c',[
+   ('Joyeux Noël','gio-ièux noèl','SCIUAIÖ NOÈL','La Ö? Bocca a cuoricino.'),
+   ('Sapin','sa-pìn','SAPÈN','L\'albero. La N quasi non si sente.'),
+   ('Bûche de Noël','bù-che de noèl','BÜSC DE NOÈL','Il tronchetto. Si mangia, non si brucia.'),
+   ('Réveillon','re-veil-lòn','REVEIÒN','La cena della vigilia. Lunga.'),
+   ('Cadeaux','ca-de-àux','CADÒ','7 lettere, 2 sillabe. Tanta carta, come i regali.'),
+   ('Saint-Sylvestre','saint sil-vè-stre','SEN SILVÈSTR','Il 31 dicembre. La T di Saint è muta.')],
+   'Qual è la parola di Natale che ti esce peggio?'),
 }
 for k in (sys.argv[1:] or EP):
     n,tema,bg,w,q=EP[k]; out,T=episode(k,n,tema,bg,w,q); print(k,round(T,1),out)

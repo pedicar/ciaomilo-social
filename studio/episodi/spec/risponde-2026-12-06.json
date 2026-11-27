@@ -1,0 +1,12 @@
+{
+  "name": "risponde-2026-12-06",
+  "mittente": "Domanda frequente",
+  "domanda": "Mi sono appena trasferito in Francia: devo iscrivermi all'AIRE?",
+  "passi": [
+    ["1. Chi deve farlo", "Sì, se ti trasferisci in Francia per più di 12 mesi.", "Va fatto entro 90 giorni dal trasferimento."],
+    ["2. Come", "Online, sul portale Fast It del Ministero degli Esteri.", "Servono la prova di residenza in Francia e il documento d'identità."],
+    ["3. E dopo", "È gratuita. Il Comune ti cancella dall'anagrafe dei residenti in Italia.", "Se cambi indirizzo in Francia, comunicalo al consolato."]
+  ],
+  "consiglio": ["Il consiglio di Milo", "Ogni consolato ha la sua lista di documenti: controllala prima.", "Fonte: siti dei consolati d'Italia · Guide su ciaomilo.it"],
+  "chiusura": "Tu ti sei già iscritto all'AIRE?"
+}
