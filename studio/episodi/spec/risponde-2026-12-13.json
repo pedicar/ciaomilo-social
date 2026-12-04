@@ -1,0 +1,12 @@
+{
+  "name": "risponde-2026-12-13",
+  "mittente": "Domanda frequente",
+  "domanda": "Vivo in Francia: devo cambiare la patente italiana?",
+  "passi": [
+    ["1. In generale no", "La patente italiana vale in Francia finché è valida.", "Anche se ci vivi stabilmente."],
+    ["2. Quando è obbligatorio", "Se scade, se la perdi o te la rubano, o se chiedi una nuova categoria.", "Oppure dopo un'infrazione in Francia con perdita di punti o sospensione."],
+    ["3. Come", "Si chiede la conversione online, sul sito dell'ANTS.", "Se vivi in Francia, l'Italia non può più rinnovartela."]
+  ],
+  "consiglio": ["Il consiglio di Milo", "Controlla la data di scadenza: è lì che scatta la conversione.", "Fonte: service-public.fr · Guide su ciaomilo.it"],
+  "chiusura": "Tu guidi ancora con la patente italiana?"
+}

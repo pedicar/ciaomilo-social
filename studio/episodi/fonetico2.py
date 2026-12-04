@@ -10,7 +10,7 @@ def episode(name, n, tema, hook_bg, words, question):
         sc.append(dict(d=3.1, bg=bg, fg=N, sfx=[(0.05,'pop'),(0.95,'buzz'),(1.4,'boing'),(1.45,'ding')],
           html=f'<span class="k" style="color:{acc}">Parola n. {i+1}</span><div class="mid pop" data-at="0.05" lang="fr">{fr}</div>'
                f'<div class="p" data-at="0.5">Non si legge <span class="strike" data-s="0.9">«{wrong}»</span></div>'
-               f'<div class="big pop" data-at="1.4" style="color:{acc};line-height:1.18;font-size:{130 if len(right)<12 else 100}px">«{right}»</div>'
+               f'<div class="big pop" data-at="1.4" style="color:{acc};line-height:1.18;font-size:{130 if len(right)<11 else 100}px">«{right}»</div>'
                f'<div class="p" data-at="1.9" style="opacity:.85">{joke}</div>'))
     sc.append(endcard(question))
     return build(name, sc, series='Milo in 15 secondi')
@@ -47,6 +47,14 @@ EP={
    ('Cadeaux','ca-de-àux','CADÒ','7 lettere, 2 sillabe. Tanta carta, come i regali.'),
    ('Saint-Sylvestre','saint sil-vè-stre','SEN SILVÈSTR','Il 31 dicembre. La T di Saint è muta.')],
    'Qual è la parola di Natale che ti esce peggio?'),
+ 'fonetico-mercato': (6,'Al mercato','#0f7a52',[
+   ('Poireau','poi-rèau','PUARÒ','Il porro. Sette lettere, due suoni.'),
+   ('Champignon','ciam-pi-gnòn','SCIANPIGNÒN','Il fungo. La G e la N si fanno una sola.'),
+   ('Œufs','o-è-ufs','Ö','Le uova. Quattro lettere, mezzo suono.'),
+   ('Courgette','cur-gèt-te','CURSCÈT','La zucchina. Niente G dura, mi dispiace.'),
+   ('Haricots','a-ri-còts','ARICÒ','I fagioli. La H, la T e la S restano a casa.'),
+   ('Pamplemousse','pam-ple-mùs-se','PANPLEMÙS','Il pompelmo. La parola più bella del mercato.')],
+   'Qual è la parola del mercato che sbagli sempre?'),
 }
 for k in (sys.argv[1:] or EP):
     n,tema,bg,w,q=EP[k]; out,T=episode(k,n,tema,bg,w,q); print(k,round(T,1),out)
