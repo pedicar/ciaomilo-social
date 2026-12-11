@@ -1,0 +1,12 @@
+{
+  "name": "risponde-2026-12-20",
+  "mittente": "Domanda frequente",
+  "domanda": "Sono in affitto in Francia: posso avere l'aiuto della CAF?",
+  "passi": [
+    ["1. Le condizioni", "Dev'essere la tua residenza principale: ci vivi almeno 8 mesi l'anno.", "L'alloggio deve essere decente. E non vale se lo affitti dai tuoi genitori o dai tuoi figli."],
+    ["2. La domanda", "Si fa online sul sito della CAF, dal tuo account.", "Se non ce l'hai ancora, prima crei l'account CAF."],
+    ["3. Non aspettare", "Il diritto parte dal mese dopo la domanda.", "L'importo dipende dalle tue entrate e dalla tua situazione."]
+  ],
+  "consiglio": ["Il consiglio di Milo", "Fai la domanda appena firmi il contratto: prima la fai, prima parte il diritto.", "Fonte: service-public.fr · Guide su ciaomilo.it"],
+  "chiusura": "Tu l'hai già chiesto?"
+}
