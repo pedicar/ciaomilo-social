@@ -1,0 +1,12 @@
+{
+  "name": "risponde-2026-12-27",
+  "mittente": "Domanda frequente",
+  "domanda": "Lascio l'appartamento: entro quando mi restituiscono la cauzione?",
+  "passi": [
+    ["1. Quando parte", "Il termine parte dal giorno in cui riconsegni le chiavi.", "Di persona o con raccomandata con ricevuta di ritorno."],
+    ["2. Quanto tempo", "1 mese se l'état des lieux di uscita è uguale a quello d'entrata.", "2 mesi se non lo è. Le trattenute vanno giustificate: foto, fatture, preventivi."],
+    ["3. Se è in ritardo", "Per ogni mese di ritardo il proprietario ti deve il 10% dell'affitto.", "Affitto senza spese. Ma solo se gli hai dato il tuo nuovo indirizzo."]
+  ],
+  "consiglio": ["Il consiglio di Milo", "All'uscita fai foto di ogni stanza e lascia il nuovo indirizzo per iscritto.", "Fonte: service-public.fr · Guida sulla casa su ciaomilo.it"],
+  "chiusura": "A te l'hanno restituita in tempo?"
+}
